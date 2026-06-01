@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer components {
+  
+  .button-primary {
+    @apply bg-[#0057B8] px-6 py-2 rounded-full font-medium hover:bg-black hover:text-[#0057B8] transition-all duration-300;
+  }
+
+  /* Button */
+  .button-secondary {
+    @apply bg-transparent  border-[#0057B8] border-2   text-[#0057B8] px-6 py-2 rounded-full font-medium hover:bg-[#0057B8] transition-all duration-30;
+  }
+}
