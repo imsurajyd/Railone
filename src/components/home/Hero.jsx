@@ -6,7 +6,7 @@ import iphone from '../../assets/icons/iphone.png'
 
 const Hero = () => {
   return (
-    <div className='w-full h-300 lg:h-160 bg-red-500 relative'>
+    <div className='w-full h-300 lg:h-160 relative'>
 
         <img className="w-dvw h-full lg:h-full object-cover" src={rail} alt="rail" />
 
