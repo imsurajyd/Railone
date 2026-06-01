@@ -99,7 +99,7 @@ const Navbar = () => {
       />
 
       <aside
-        className={`fixed top-0 right-0 z-[60] h-screen w-85 max-w-[90%] bg-white transition-transform duration-300 dark:bg-[#121417] ${
+        className={`fixed top-0 right-0 z-60 h-screen w-85 max-w-[90%] bg-white transition-transform duration-300 dark:bg-[#121417] ${
           open ? "translate-x-0" : "translate-x-full"
         }`}
       >
